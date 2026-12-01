@@ -1,0 +1,21 @@
+{
+  "palettes": [
+    {"id": "studio", "name": "教室基准色板", "colors": {"blue": "#284fa0", "green": "#117447", "red": "#ac352c"}},
+    {"id": "wash", "name": "暖调色板", "colors": {"ochre": "#c29342"}}
+  ],
+  "boards": [
+    {"id": "desk", "name": "双格教室画板", "width": 2, "height": 1, "palette_id": "studio"},
+    {"id": "same", "name": "双格暖调画板", "width": 2, "height": 1, "palette_id": "wash"},
+    {"id": "small", "name": "单格教室画板", "width": 1, "height": 1, "palette_id": "studio"}
+  ],
+  "frames": [
+    {"id": "blue", "board_id": "desk", "edits": [[0, 0, "blue"]]},
+    {"id": "red", "board_id": "desk", "edits": [[0, 0, "red"]]},
+    {"id": "wash", "board_id": "same", "edits": [[0, 0, "ochre"]]},
+    {"id": "mini", "board_id": "small", "edits": []}
+  ],
+  "shots": [
+    {"id": "lesson", "board_id": "desk", "holds": [["blue", 2], ["red", 1]]},
+    {"id": "empty", "board_id": "desk", "holds": []}
+  ]
+}

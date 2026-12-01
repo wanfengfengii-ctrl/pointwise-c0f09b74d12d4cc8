@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kind": "web",
+  "setup": [],
+  "start": ["sh", "-c", "test \"$1\" = 127.0.0.1 && exec python3 -B -m release.app serve --db .pointwise-classroom.sqlite3 --port \"$2\"", "classroom", "${POINTWISE_HOST}", "${POINTWISE_PORT}"],
+  "readiness_path": "/",
+  "verify": ["sh", "-c", "python3 -B check_project.py && python3 -B -m samples.trial_requests"],
+  "demo": ["python3", "-B", "-m", "samples.trial_requests"]
+}
